@@ -5,12 +5,12 @@
 
 ## Sommaire
 
-1. [📌 Vue d'ensemble & comparaison des branches](#1--vue-densemble--comparaison-des-branches)
-2. [📁 Arborescence & rôle de chaque fichier](#2--arborescence--rôle-exhaustif-de-chaque-fichier)
-3. [🛠️ Architecture technique & fonctionnement interne](#3-️-architecture-technique--fonctionnement-interne)
-4. [🔍 Dissection & anatomie du code](#4--dissection--anatomie-du-code)
-5. [⚙️ Configuration, installation & déploiement](#5-️-guide-de-configuration-installation--déploiement)
-6. [💡 Maintenance & évolutions futures](#6--guide-de-maintenance--évolutions-futures)
+1. 📌 Vue d'ensemble & comparaison des branches
+2. 📁 Arborescence & rôle de chaque fichier
+3. 🛠️ Architecture technique & fonctionnement interne
+4. 🔍 Dissection & anatomie du code
+5. ⚙️ Configuration, installation & déploiement
+6. 💡 Maintenance & évolutions futures
 
 ---
 
