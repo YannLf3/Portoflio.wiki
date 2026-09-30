@@ -1,6 +1,6 @@
 # 📚 Wiki technique — Portfolio Yann Le Flohic (`YannLf3/Portoflio`)
 
-> Documentation d'architecture et cours technique du dépôt, basée sur l'analyse du code des branches **`main`** et **`backend+BDD`** (état au 30/09/2026).
+> Documentation d'architecture et cours technique du dépôt, basée sur l'analyse du code des branches **`main`** et **`backend+BDD`**.
 > Chaque affirmation de ce wiki renvoie à un fichier réel du dépôt. Les passages marqués **⚠️** signalent un bug ou un risque constaté dans le code ; les passages **💡** donnent une correction ou une bonne pratique.
 
 ## Sommaire
